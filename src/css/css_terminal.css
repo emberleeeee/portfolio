@@ -76,7 +76,7 @@ main{flex:1;padding:34px 12px 24px;outline:none}
 /* ---------- display type ---------- */
 h1,h2,h3,h4,h5{margin:0;font-weight:400}
 .name,.screen-title{font:400 var(--fs-1)/.95 var(--display);letter-spacing:.02em}
-.name{margin:0 0 22px}
+.name{margin:0;padding:clamp(20px,5vw,56px) 0 clamp(36px,8vw,96px)}
 /* terminal themes set headings in caps; the text itself is written in normal case */
 .name,.screen-title,.lede,.caps{text-transform:uppercase}
 .screen-title{margin:0 0 8px}
